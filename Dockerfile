@@ -37,6 +37,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     apt-get install -qq -y --no-install-recommends \
         fonts-noto-cjk \
         kde-cli-tools \
+        libcrypto++-utils \
         libnss3-dev \
         libxcomposite-dev \
         libxdamage-dev \
