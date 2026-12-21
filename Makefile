@@ -1,7 +1,7 @@
 SHELL := /usr/bin/env bash
 
 # Docker repository for tagging and publishing
-CALIBRE_VERSION ?= 9.20.0
+CALIBRE_VERSION ?= 9.21.0
 
 DOCKER_REPO ?= docker.io
 EXPOSED_PORT ?= 8321
