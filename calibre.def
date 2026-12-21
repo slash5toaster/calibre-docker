@@ -3,7 +3,7 @@ From: debian:stable-slim
 Stage: spython-base
 
 %arguments
-   CALIBRE_VERSION=9.20.0
+   CALIBRE_VERSION=9.21.0
 
 %files
    calibre_backups/calibre_backup.sh /usr/local/bin/calibre_backup.sh
@@ -40,6 +40,7 @@ Stage: spython-base
  && apt-get install -qq -y --no-install-recommends \
         fonts-noto-cjk \
         kde-cli-tools \
+        libcrypto++-utils \
         libnss3-dev \
         libxcomposite-dev \
         libxdamage-dev \
